@@ -1,0 +1,88 @@
+ body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #d0f4de, #a9def9);
+  min-height: 100vh;
+}
+
+.explore-page {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.explore-title {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: linear-gradient(to right, #06beb6, #48b1f3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 40px;
+}
+
+.component-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.component-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  color: #1e3d59;
+}
+
+.component-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.component-card h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.component-card p {
+  font-size: 16px;
+  color: #2e4a62;
+}
+
+/* ✅ Responsive Typography */
+@media (max-width: 768px) {
+  .explore-title {
+    font-size: 42px;
+  }
+
+  .component-card {
+    padding: 24px 16px;
+  }
+
+  .component-card h2 {
+    font-size: 20px;
+  }
+
+  .component-card p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .explore-title {
+    font-size: 36px;
+  }
+
+  .component-card {
+    padding: 20px 14px;
+  }
+
+  .component-grid {
+    gap: 20px;
+  }
+}

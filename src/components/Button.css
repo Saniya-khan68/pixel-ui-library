@@ -1,0 +1,89 @@
+ /* Container */
+.component-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: #111827;
+  color: #f9fafb;
+}
+
+/* View Code button */
+.view-btn {
+  padding: 10px 20px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s ease;
+}
+.view-btn:hover {
+  background: #2563eb;
+}
+
+/* Preview area */
+.preview-box {
+  margin: 10px 0;
+}
+
+/* Custom Button */
+.custom-btn {
+  background-color: #10b981;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+.custom-btn:hover {
+  background-color: #059669;
+}
+
+/* Code block container */
+.code-block {
+  background-color: #1f2937;
+  padding: 16px;
+  margin-top: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 600px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  color: #e5e7eb;
+  box-shadow: 0 0 8px rgba(0,0,0,0.5);
+  position: relative;
+  border: 2px solid transparent;
+  transition: border 0.3s ease;
+}
+
+/* Flash animation after copying */
+.flash-border {
+  border-color: #22c55e;
+  box-shadow: 0 0 15px #22c55e;
+}
+
+/* Copy Button */
+.copy-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #facc15;
+  color: black;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.copy-btn:hover {
+  background-color: #eab308;
+}

@@ -1,24 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Dashboard from "./pages/Dashboard";
+import NavbarDemo from "./components/Navbar";
+import ButtonDemo from "./components/Button";
+import FormDemo from "./components/Form";
+import FooterDemo from "./components/Footer";
+import TableDemo from './components/Table';
+import ImageDemo from './components/Image';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/components/navbar" element={<NavbarDemo />} />
+        <Route path="/components/button" element={<ButtonDemo />} />
+        <Route path="/components/form" element={<FormDemo />} />
+        <Route path="/components/footer" element={<FooterDemo />} />
+        <Route path="/components/table" element={<TableDemo />} /> 
+        <Route path="/components/image" element={<ImageDemo />} /> {/* ✅ Fixed path */}
+      </Routes>
+    </Router>
   );
 }
 

@@ -1,0 +1,12 @@
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.footer-preview {
+  margin-top: 20px;
+}
